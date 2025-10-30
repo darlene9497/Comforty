@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="/styles/signin.css">
+</head>
+<body>
+    <div id="navbar"></div>
+    <main class="sign-in">
+        <div class="sign-in__container">
+            <div class="sign-in__container--heading">
+                <h1>Sign In</h1>
+            </div>
+            <div class="sign-in__container--form">
+                <form id="signIn">
+                    <input
+                    type="email"
+                    placeholder="Email"
+                    id="email"
+                    required>
+
+                    <div class="password-input">
+                        <input
+                        type="password"
+                        placeholder="Password"
+                        id="password"
+                        required>
+
+                        <img src="/assets/icons/Eye.png" class="eye-icon" alt="eye icon">
+                    </div>
+
+                    <div class="checkbox-pass">
+                        <div class="checkbox-input">
+                            <input type="checkbox" name="rem-me" id="rem-me">
+                            <label for="rem-me">Remember Me</label>
+                        </div>
+                        <p>Forgot Password</p>
+                    </div>
+
+                    <button type="submit">
+                        Sign In
+                        <img src="/assets/icons/Right 24px.png" alt="right attow">
+                    </button>
+                    
+                    <p class="account-signup">Don’t have account? <a href="#">Sign Up</a></p>
+                </form>
+            </div>
+        </div>
+    </main>
+    <div id="footer"></div>
+    <script src="/scripts/include.js"></script>
+</body>
+</html>
